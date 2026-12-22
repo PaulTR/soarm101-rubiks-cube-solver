@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MuJoCo & runtime logs
+MUJOCO_LOG.TXT
+*.log
+*.mcap
+.robot_calibration.json
+
+# Intermediate manual render scratch (final PDF lives in docs/Rubiks_Cube_Claw_Assembly_Manual.pdf)
+docs/_build_manual/

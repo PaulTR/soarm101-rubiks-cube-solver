@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rubiks-cube-claw"
+version = "2.0.0"
+description = "Autonomous dual-arm SO-ARM101 Rubik's Cube solver with 100% in-air bimanual handoffs, closed-loop drop recovery, and the custom 3D-printable Cube Claw v2 parallel gripper."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mujoco>=3.2.0",
+    "numpy>=1.24.0",
+    "kociemba>=1.2.1",
+]
+
+[project.optional-dependencies]
+studio = [
+    "mujoco>=4.0.1",
+    "mujoco-studio-wasm",
+]
+cad = [
+    "build123d",
+    "pillow>=10.0.0",
+]
+hardware = [
+    "feetech-servo-sdk",
+    "pyserial>=3.5",
+    "opencv-python>=4.8.0",
+]

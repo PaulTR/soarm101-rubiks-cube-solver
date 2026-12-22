@@ -1,0 +1,4 @@
+# Core simulation, kinematics & Kociemba 3x3 Rubik's Cube solver
+mujoco>=3.2.0
+numpy>=1.24.0
+kociemba>=1.2.1
